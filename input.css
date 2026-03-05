@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --font-poppin: "Poppins", sans-serif;
+}
+
+@layer base {
+  * {
+    @apply box-border p-0 m-0 font-poppin;
+  }
+
+  body {
+    @apply bg-cyan-100;
+  }
+}
+
+@layer utilities {
+  .smooth-transition {
+    @apply transition-colors duration-200 ease-in;
+  }
+
+  .button-size-1 {
+    @apply font-bold cursor-pointer text-xs w-28 h-9 flex items-center justify-center rounded-xl hover:outline-3 ;
+  }
+
+  .button-size-2 {
+    @apply cursor-pointer w-20 h-8 flex items-center justify-center border-2 rounded-xl text-xs font-semibold;
+  }
+}
